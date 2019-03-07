@@ -8,4 +8,4 @@ No arquivo `package.json` ajuste o atributo `version` com a versão correta do c
 
 ## Publicar
 
-Para publicar o componente, execute o comando `npm publish --access public`
+Para publicar o componente, execute o comando `npm publish --access public --scope lemaf`
