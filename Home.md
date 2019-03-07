@@ -1,1 +1,1 @@
-Welcome to the lemaf-vue-range-picker wiki!
+- [Instruções para publicação no npm](https://github.com/Lemaf/lemaf-vue-range-picker/wiki/Como-publicar-o-componente-no-NPM)
